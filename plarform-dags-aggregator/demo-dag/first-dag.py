@@ -27,7 +27,8 @@ with DAG(
            #     'can_delete'
            #},
            'DAGs': {
-                'can_read'
+                'can_read',
+                'can_edit'
                
             }},
         'role_ashis-pattjoshi': {

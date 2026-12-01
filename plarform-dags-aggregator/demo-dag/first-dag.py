@@ -21,7 +21,7 @@ with DAG(
     schedule='0 * * * *',
     #schedule_interval='*/15 * * * *',
     access_control={
-        'role_ashis123': {
+        'role_ashis': {
            #'DAG Runs': {
            #     'can_read',
            #     'can_delete'

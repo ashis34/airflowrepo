@@ -27,8 +27,8 @@ with DAG(
            #     'can_delete'
            #},
            'DAGs': {
-                'can_read',
-                'can_edit'
+                'can_read'
+                #'can_edit'
                 #'can_delete'
                
             }},
